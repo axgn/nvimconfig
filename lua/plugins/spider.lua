@@ -2,6 +2,11 @@ return {
     {
         "chrisgrieser/nvim-spider",
         vscode = true,
+        opts = {
+            skipInsignificantPunctuation = false,
+            consistentOperatorPending = true,
+            subwordMovement = true,
+        },
         keys = {
             {
                 "<leader>w",
