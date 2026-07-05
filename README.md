@@ -1,0 +1,3 @@
+# 💤 LazyVim
+
+my LazyVim config
