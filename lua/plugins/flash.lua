@@ -2,7 +2,7 @@ return {
 	{
 		"folke/flash.nvim",
 		event = "VeryLazy",
-        vscode = true,
+		vscode = true,
 		-- keys = {
 		-- 	{ "s", mode = { "n", "x", "o" }, function() require("flash").jump() end, desc = "Flash" },
 		-- 	{ "S", mode = { "n", "x", "o" }, function() require("flash").treesitter() end, desc = "Flash Treesitter" },
@@ -20,31 +20,31 @@ return {
 			-- 	nohlsearch = true,
 			-- },
 			modes = {
-			-- 	char = {
-			-- 		char_actions = function()
-			-- 			return {
-			-- 				[";"] = "next",
-			-- 				["F"] = "left",
-			-- 				["f"] = "right",
-			-- 			}
-			-- 		end,
-			-- 		enabled = true,
-			-- 		keys = { "f", "F", "t", "T", ";" },
-			-- 		highlight = {
-			-- 			backdrop = false,
-			-- 		},
-			-- 		jump_labels = true,
-			-- 		multi_line = true,
-			-- 	},
-				search = {
-					enabled = true,
+				-- 	char = {
+				-- 		char_actions = function()
+				-- 			return {
+				-- 				[";"] = "next",
+				-- 				["F"] = "left",
+				-- 				["f"] = "right",
+				-- 			}
+				-- 		end,
+				-- 		enabled = true,
+				-- 		keys = { "f", "F", "t", "T", ";" },
+				-- 		highlight = {
+				-- 			backdrop = false,
+				-- 		},
+				-- 		jump_labels = true,
+				-- 		multi_line = true,
+				-- 	},
+				-- search = {
+				-- enabled = true,
 				-- 	highlight = {
 				-- 		backdrop = false,
 				-- 	},
-					-- jump = {
-					-- 	autojump = false,
-					-- },
-				},
+				-- jump = {
+				-- 	autojump = false,
+				-- },
+				-- },
 			},
 			-- prompt = {
 			-- 	win_config = { border = "none" },
