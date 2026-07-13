@@ -8,13 +8,44 @@
 local map = vim.keymap.set
 local umap = vim.keymap.del
 
-local C = require 'vscode-multi-cursor'
 
 if vim.g.vscode then
+  local C = require 'vscode-multi-cursor'
+  local vscode = require 'vscode'
   umap("n", "<leader>cd", { desc = "Line Diagnostics" })
   umap("n", "]d", { desc = "Next Diagnostic" })
   umap("n", "[d", { desc = "Prev Diagnostic" })
+  
+  map("i", "<C-l>", "<Esc>la", { remap = true })
+
   map("n", "U", "<C-r>", { desc = "redo" })
+  map("n", "<leader>aa", function()
+    vscode.action("editor.action.inlineSuggest.commit")
+  end)
+
+  map("n", "<leader>vb", function()
+    vscode.action("workbench.action.toggleSidebarVisibility")
+  end)
+
+  map("n", "<leader>gh", function()
+    vscode.action("git.viewFileHistorygit.commit")
+  end)
+  map("n", "<leader>gc", function()
+    vscode.action("git.commit")
+  end)
+  map("n", "<leader>gs", function()
+    vscode.action("git.sync")
+  end)
+  -- map("n", "<leader>ar", function()
+  --   vim.cmd('startinsert')
+  --   vim.schedule(function()
+  --     vscode.action('editor.action.inlineSuggest.acceptNextWord')
+  --     vim.schedule(function()
+  --       vim.cmd('stopinsert')
+  --     end)
+  --   end)
+  -- vscode.action("editor.action.inlineSuggest.acceptNextWord")
+  -- end)
   -- map({ "n", "i", "x" }, "gb", function()
   --   require("vscode-multi-cursor").addSelectionToNextFindMatch()
   -- end, { desc = "multi cursor next word" })

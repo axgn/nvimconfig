@@ -7,7 +7,7 @@ return {
 		-- 	{ "s", mode = { "n", "x", "o" }, function() require("flash").jump() end, desc = "Flash" },
 		-- 	{ "S", mode = { "n", "x", "o" }, function() require("flash").treesitter() end, desc = "Flash Treesitter" },
 		-- },
-		opts = {
+		-- opts = {
 
 			-- char = {
 			-- 	keys = { "f", "F", "t", "T" },
@@ -19,7 +19,7 @@ return {
 			-- 	autojump = true,
 			-- 	nohlsearch = true,
 			-- },
-			modes = {
+			-- modes = {
 				-- 	char = {
 				-- 		char_actions = function()
 				-- 			return {
@@ -45,13 +45,13 @@ return {
 				-- 	autojump = false,
 				-- },
 				-- },
-			},
+			-- },
 			-- prompt = {
 			-- 	win_config = { border = "none" },
 			-- },
 			-- search = {
 			-- 	wrap = true,
 			-- },
-		},
+		-- },
 	},
 }
