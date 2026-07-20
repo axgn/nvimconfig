@@ -15,8 +15,9 @@ if vim.g.vscode then
   umap("n", "<leader>cd", { desc = "Line Diagnostics" })
   umap("n", "]d", { desc = "Next Diagnostic" })
   umap("n", "[d", { desc = "Prev Diagnostic" })
-  
-  map("i", "<C-l>", "<Esc>la", { remap = true })
+
+  map("i", "<C-l>", "<Right>", { remap = true })
+  map("i", "<C-h>", "<Left>", { remap = true })
 
   map("n", "U", "<C-r>", { desc = "redo" })
   map("n", "<leader>aa", function()
@@ -46,7 +47,7 @@ if vim.g.vscode then
   --   end)
   -- vscode.action("editor.action.inlineSuggest.acceptNextWord")
   -- end)
-  -- map({ "n", "i", "x" }, "gb", function()
-  --   require("vscode-multi-cursor").addSelectionToNextFindMatch()
-  -- end, { desc = "multi cursor next word" })
+  map({ "n", "i", "x" }, "<A-d>", function()
+    C.addSelectionToNextFindMatch()
+  end, { desc = "multi cursor next word" })
 end
