@@ -4,6 +4,7 @@ return {
     dependencies = {
       "kkharji/sqlite.lua",
     },
+    enabled = false,
     -- vscode = true,
     opts = {},
     keys = {

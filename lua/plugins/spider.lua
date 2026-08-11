@@ -9,22 +9,22 @@ return {
         },
         keys = {
             {
-                "]w",
+                "w",
                 "<cmd>lua require('spider').motion('w')<CR>",
                 mode = { "n", "o", "x" },
             },
             {
-                "]e",
+                "e",
                 "<cmd>lua require('spider').motion('e')<CR>",
                 mode = { "n", "o", "x" },
             },
             {
-                "[w",
+                "b",
                 "<cmd>lua require('spider').motion('b')<CR>",
                 mode = { "n", "o", "x" },
             },
             {
-                "[e",
+                "ge",
                 "<cmd>lua require('spider').motion('ge')<CR>",
                 mode = { "n", "o", "x" },
             },
