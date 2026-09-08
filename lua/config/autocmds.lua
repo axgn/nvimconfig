@@ -8,4 +8,9 @@
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
 if vim.g.vscode then
     vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
+    vim.api.nvim_create_autocmd("BufWinLeave", {
+        callback = function()
+            vim.cmd("wshada")
+        end,
+    })
 end

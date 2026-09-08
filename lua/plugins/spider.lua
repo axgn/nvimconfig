@@ -1,6 +1,7 @@
 return {
     {
         "chrisgrieser/nvim-spider",
+        enabled = false,
         vscode = true,
         opts = {
             skipInsignificantPunctuation = false,
